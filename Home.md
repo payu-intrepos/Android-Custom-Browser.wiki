@@ -42,7 +42,7 @@ Welcome to the Android-Custom-Browser wiki!
             </LinearLayout>
         </RelativeLayout>
 
-**Note: **  
+**Note:**  
 i. id of frame layout should be parent  
 ii. default visibility of frame layout should be “gone”.  CustomBrowser will handle the same.
 
@@ -229,20 +229,20 @@ ii. default visibility of frame layout should be “gone”.  CustomBrowser will
             return progDialog;
         }
 
-######10. Add the following resources
+######10. Add the following resources in corresponding folders
 	
-a.In drawable-xxhdp  
+a.In _drawable-xxhdp_  
     l_icon1.png  
     l_icon2.png  
     l_icon3.png  
     l_icon4.png  
 
-b. In layout  
+b. In _layout_  
 prog_dialog.xml
 
-c. In style  
+c. In _style_  
 ProgressDialog.xml
 	
-e. In Animation  
+e. In _Animation_  
 fade_in.xml  
 face_out.xml  
